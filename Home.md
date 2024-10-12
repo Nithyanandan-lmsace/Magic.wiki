@@ -781,7 +781,7 @@ https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
 **Most Recent Signup:**
 - Displays the date and time of the most recent user signup for the campaign.
 
-### Campaign approval status:
+## Campaign approval status:
 
 **Open**:
 - Indicates that neither the confirmation nor the revocation link has been clicked yet, as displayed in the report table.
