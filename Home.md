@@ -781,7 +781,7 @@ https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
 **Most Recent Signup:**
 - Displays the date and time of the most recent user signup for the campaign.
 
-## Campaign approval status:
+### Campaign approval status:
 
 **Open**:
 - Indicates that neither the confirmation nor the revocation link has been clicked yet, as displayed in the report table.
@@ -823,7 +823,7 @@ Report filters allow users viewing the report to further limit the data being di
 
 ![Campaign-report-table](https://github.com/user-attachments/assets/cf3182fb-cfcf-4524-a250-bcb479bc1206)
 
-## Dash Plugin Data Source: Campaigns
+# Dash Plugin Data Source: Campaigns
 
 Dash plugin data source provides insights into campaigns created within the system. It includes key metrics and detailed statistics related to each campaign, helping administrators track user participation, campaign performance, and other relevant data.
 
