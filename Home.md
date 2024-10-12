@@ -225,8 +225,7 @@ Quick Registration is a convenient feature in the Magic Auth plugin that allows 
 
 **Enrolment duration:** You can choose a fixed date or specify a duration in days, weeks, months, or years to determine how long the course enrollment will remain active.
 
-![Quick_registration](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/1e27eaf1-483e-40d6-95cd-98e803613b48)
-
+![Magic-quick-registration](https://github.com/user-attachments/assets/fb85b268-aa54-4842-99fd-d71395ca2194)
 
 To use Quick Registration, the user must have the capability
 "*`auth/magic:cansitequickregistration`*" at the site level
@@ -464,22 +463,21 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
     **Note**: Campaign owners can set a password to secure their campaign. The password can be entered manually by the participant or submitted as a parameter in the campaign link. By using the link icon on the campaign list page, campaign owners can generate a tokenized link that includes the password as a parameter. This allows for a convenient way to share the campaign with others while pre-filling the password field.
 
-![campaign_available](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5d7bb2a0-fa84-4fcf-a24d-7ab7a2adf7dc)
-
+![campaign-password](https://github.com/user-attachments/assets/20da00d9-fa71-46ca-8ed0-5f712ae498ec)
 
 ### Appearance Settings
 
-- Logo: A file picker to upload and display a logo for the campaign.
+- **Logo:** A file picker to upload and display a logo for the campaign.
 
-- Header image: A file picker to upload and display a header image for the campaign.
+- **Header image:** A file picker to upload and display a header image for the campaign.
 
-- Background image: A file picker to upload and set a background image for the campaign.
+- **Background image:** A file picker to upload and set a background image for the campaign.
 
-- Transparent form: A checkbox field that allows users to choose whether to display a border, box-shadow, or background color for the form.
+- **Transparent form:** A checkbox field that allows users to choose whether to display a border, box-shadow, or background color for the form.
 
-- Display campaign owner's profile picture: A checkbox to choose whether to display the campaign owner's profile picture.
+- **Display campaign owner's profile picture:** A checkbox to choose whether to display the campaign owner's profile picture.
 
-- Form Position: A checkbox field that allows campaign owners to define the placement of the registration form on the signup page.
+- **Form Position:** A checkbox field that allows campaign owners to define the placement of the registration form on the signup page.
 
 ![campaign_apperaence](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/b6a41456-128f-4d21-95d3-f7ba967bf029)
 
@@ -491,31 +489,32 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
 3. **By cohort:** Restrict visibility based on the user's cohort.
 
-4. **Operator:** Select the operator for the cohort condition (either Any or All option for the cohort).
+4. **Operator:** Select the operator for the cohort condition (either Any or All options for the cohort).
 
-**Security**
+![Campaign-restrict-access](https://github.com/user-attachments/assets/94c96293-ce58-44f6-97af-ed51902b49c4)
+
+### Security
 
 1. **reCAPTCHA**: Choose an option from the multi-select field to enable or disable the reCAPTCHA feature on the campaign form.
 
 2. **Require email confirmation**: Force users to confirm their account with an email before the sign up is complete. This setting is only applicable for new user accounts created via a campaign.
 
-   - No: After signing up for the campaign, the specific user is logged in, and email confirmation is not needed.
+   - **No:** After signing up for the campaign, the specific user is logged in, and email confirmation is not needed.
 
-   - Yes: After signing up for the campaign, the specific user needs to confirm their account via email to log in.
+   - **Yes:** After signing up for the campaign, the specific user needs to confirm their account via email to log in.
 
-   - Partial: After signing up for the campaign, the specific user will be logged in. However, for subsequent logins, the user needs to confirm their account via email.
+   - **Partial:** After signing up for the campaign, the specific user will be logged in. However, for subsequent logins, the user needs to confirm their account via email.
 
 ![security](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/3be2773b-1092-46c5-afa1-be0551ed85d0)
-
 
 ### Payment
 
 1. **Type**: Specifies whether the campaign is free or paid using the multi-select option.
-   - Free: Users can sign up for the campaign without any cost.
-   - Paid: Users are required to make a payment for the campaign after signing up.
-     - Fee: The amount that needs to be paid upon sign up.
-     - Currency: Choose the currency for the fee from the multi-select option.
-     - Account: The registration fee will be paid to the selected account in the multi-select option.
+   - **Free:** Users can sign up for the campaign without any cost.
+   - **Paid:** Users are required to make a payment for the campaign after signing up.
+     - **Fee:** The amount that needs to be paid upon sign up.
+     - **Currency:** Choose the currency for the fee from the multi-select option.
+     - **Account:** The registration fee will be paid to the selected account in the multi-select option.
 
 ![payment](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/c7fe44a1-d015-4820-b793-14a6f637176e)
 
@@ -535,57 +534,58 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
 7. **Notify before expiry:** Once the expiration date is enabled, this option allows you to send notifications to users prior to the expiration date, ensuring they are aware of the upcoming expiration and can take necessary actions.
 
+![Campaign-expiry](https://github.com/user-attachments/assets/be5fca43-8f04-49ae-9d24-5f3de0bad222)
 
 ### Redirect after form submission
 
 1. **Redirect after form submission**: This setting determines if the user shall be redirected to a summary page after submitting the form.
-    - No redirect: After submitting the campaign, the summary page content is displayed on the same page.
-    - Redirect to the summary page: After submitting the campaign, the user is redirected to the summary page.
-     - Summary page content: Enter the summary content in the text area field that you want to display on the page.
-    - Redirect to the URL: After submitting the campaign, the user is redirected to the specified URL page.
-     - Redirect to URL: Enter the URL to which the user should be redirected after submission.
+    - **No redirect:** After submitting the campaign, the summary page content is displayed on the same page.
+    - **Redirect to the summary page:** After submitting the campaign, the user is redirected to the summary page.
+     - **Summary page content:** Enter the summary content in the text area field that you want to display on the page.
+    - **Redirect to the URL:** After submitting the campaign, the user is redirected to the specified URL page.
+     - **Redirect to URL:** Enter the URL to which the user should be redirected after submission.
 
 ![redirect](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/958e51ea-d06c-4f5d-8d14-3e76c3481342)
 
 ### Approval
 
 1. **Type:**
-    - Disabled: No approval process.
-    - Information: Users, whether they have a parent or not, can click the confirmation link to create an account with the assigned relationship role. For payments, either the user or parent can use the confirmation link to complete the payment process.
+    - **Disabled:** No approval process.
+    - **Information:** Users, whether they have a parent or not, can click the confirmation link to create an account with the assigned relationship role. For payments, either the user or parent can use the confirmation link to complete the payment process.
     Regarding email confirmation, if set to "No," users will have full access without needing further confirmation. If set to "Yes," email confirmation is required before access is granted. With the "Partial" option, users receive one-time access until the confirmation is completed.
 
-    - Opt-in: For the Opt-in process, both the user’s and parent’s email addresses are required. Once the user enters their details in the magic campaign form, Moodle sends a welcome message with a generated password to both the learner and the parent. Only the parent will receive the confirmation link
+    - **Opt-in:** For the Opt-in process, both the user’s and parent’s email addresses are required. Once the user enters their details in the magic campaign form, Moodle sends a welcome message with a generated password to both the learner and the parent. Only the parent will receive the confirmation link
 
             ***New Parent Approval (Opt-in):***
 
             - Only the parent’s email is required to create the campaign. Moodle sends a welcome message with a generated password to the parent. The learner and parent are then assigned their respective roles in the system.
 
-    - Campaign opt-out: For the Campaign Opt-out process, both the user’s and parent’s email addresses are required. The confirmation link is sent to both the user and the parent, while the revoke link is sent only to the parent.
+    - **Campaign opt-out:** For the Campaign Opt-out process, both the user’s and parent’s email addresses are required. The confirmation link is sent to both the user and the parent, while the revoke link is sent only to the parent.
 
-    -Full Opt-out: In the Campaign Opt-out process, both the user’s and parent’s email addresses are required. The confirmation link is sent to both the user and the parent, while the revocation link is sent only to the parent. Clicking the revocation link revokes the campaign assignments, setting the user account to unconfirmed and changing the authentication method to no login. This effectively prevents the user from logging in, and the account will be deleted according to the "Delete not fully set up users after" setting, which defaults to 7 days.
+    - **Full Opt-out:** In the Campaign Opt-out process, both the user’s and parent’s email addresses are required. The confirmation link is sent to both the user and the parent, while the revocation link is sent only to the parent. Clicking the revocation link revokes the campaign assignments, setting the user account to unconfirmed and changing the authentication method to no login. This effectively prevents the user from logging in, and the account will be deleted according to the "Delete not fully set up users after" setting, which defaults to 7 days.
 
     **Note:** Enabling the "Parent Email Address" option in the campaign form settings is required for the "Approval" type option to function properly.
 
-![approval-campaign](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/8a5c8500-01a5-4b84-8f5a-e93dedcb75d0)
+![Campaign-Approval-type](https://github.com/user-attachments/assets/7f1ebed9-9fac-4739-bb9e-3b59f5573365)
 
 
 ### Campaign Course
 
 1. **Campaign course**:
-    - Disabled: Selecting this option disables the user from auto-enrolling in the campaign course.
-    - Course1: Selecting the course will enroll the user in the selected course after signing up for the campaign course.
+    - **Disabled:** Selecting this option disables the user from auto-enrolling in the campaign course.
+    - **Course1:** Selecting the course will enroll the user in the selected course after signing up for the campaign course.
 
 2. **Course role for student**:
-    - Disabled: Selecting this option prevents the user from assigning roles for the selected course context.
-    - Roles: Select the available roles in the option to assign the user to the selected course context.
+    - **Disabled:** Selecting this option prevents the user from assigning roles for the selected course context.
+    - **Roles:** Select the available roles in the option to assign the user to the selected course context.
 
 3. **Course role for "Parent" user**:
     - Disabled: Selecting this option prevents the "Parent" user from assigning roles for the course context.
     - Roles: Select the available roles from the options to assign the 'Parent' user to the selected course.
 
 4. **Groups**:
-    - Disabled: This option disables the group for the user in the selected course.
-    - Campaign: This option allows the creation of a new group with the Campaign's title and assigns the user to that group when the user signs up for the campaign.
+    - **Disabled:** This option disables the group for the user in the selected course.
+    - **Campaign:** This option allows the creation of a new group with the Campaign's title and assigns the user to that group when the user signs up for the campaign.
     - Per User: This option allows the creation of a new group with the user's name who created the campaign and assigns the user to that group when the user signs up for the campaign.
 
         ***Group messaging***:
@@ -596,19 +596,17 @@ The concept of magic campaign in Magic authentication allows users to create cus
         - Enable or disable the "Group Enrolment Key" option for the campaign course groups.
         - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Enrolment key' option will be hidden.
 
-
 5. **Group Capacity**:
     - The number specified in the 'Group capacity' option represents the maximum number of users who can utilize the 'Group enrollment key' to access the course.
     - If '0' is entered in the input value, the capacity is considered unlimited.
     - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Capacity' option will be hidden.
 
 6. **Grouping**:
-    - Disabled: This option prevents the user from being grouped.
+    - **Disabled:** This option prevents the user from being grouped.
     - Select the grouping in the 'Grouping' option that allows the creation of the selected group within that grouping.
     - When the 'Disabled' option is selected for the 'Group' setting, the 'Grouping' option will be hidden.
 
 ![campaign-course](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/2b264803-006d-4ab0-8256-a89d219f57c2)
-
 
 ### Form fields
 
@@ -686,7 +684,7 @@ Each form field can be configured with the following options:
 
 ![campaign_followup](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5a9b62e5-99a4-4503-b5dd-725d05fe4396)
 
-## Report sources: Payment transactions
+# Report sources: Payment transactions
 
 It provide comprehensive insights into financial activities, combining authentication details with transaction reporting for a more holistic understanding.
 
@@ -724,182 +722,243 @@ It provide comprehensive insights into financial activities, combining authentic
 
 ![payment-transaction-report](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/d778f307-f862-43b9-b07b-97f0ef80ff4a)
 
-## Bank Transference support:
+# Bank Transference support:
 
 The back transference payment gateway is integrated into the magic campaign to facilitate user registrations and payments. This feature is particularly important during the registration process, as it allows users to complete their payments securely. By ensuring that users can trust the payment process, this feature enhances their overall experience with the magic campaign, making them more likely to complete their registrations and engage with the offerings confidently.
 
-## Report sources: Campaigns
+![Ban-transference-Campaign-Payment](https://github.com/user-attachments/assets/a49f368e-00ca-4be4-8d3f-9092a83c2be4)
+
+
+# Report sources: Campaigns
 
 In the Moodle custom reports builder, you will see a list of custom reports related to the campaign sources.
 
-Once "Campigns" report source is created as the custom report, the fields for "Campaigns," "Campaign groups," "Campaign statistics," "Campaign approval status," "User statistics," and "User" will be available. Clicking on these links will add the corresponding data to the reports table.
+Once the "Campaigns" report source is created as the custom report, the fields for "Campaigns," "Campaign groups," "Campaign statistics," "Campaign approval status," "User statistics," and "User" will be available. Clicking on these links will add the corresponding data to the reports table.
 
-### Campaign fields:
+## Campaign fields:
 
 The list of the campaign fields are explained here,
 
 https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
 
-### Campaign Groups:
+## Campaign Groups:
 
-**Group Name:**
+**Group Name**:
 - Displays the name of the campaign course in the report table.
-**Group ID:**
+
+**Group ID**:
 - Shows the unique ID of the campaign group in the report table.
-**Group Capacity:**
+
+**Group Capacity**:
 - Represents the maximum number of users who can use the 'Group Enrollment Key' to access the course.
-**Member Count:**
+
+**Member Count**
 - Displays the total number of members in the campaign group in the report table.
-**Group Available Seats:**
-- Shows the number of available seats in the campaign group in the report table.
-**Status:**
+
+**Group Available Seats**
+- The number of available seats in the campaign group is shown in the report table.
+
+**Status**
 - Indicates whether the group is Available or Full.
 
-### Campaign Statics:
+## Campaign Statics:
 
 **Confirmed Users:**
 - Displays the number of users who have completed the signup process and confirmed their accounts.
+
 **Unconfirmed Users:**
 - Shows the number of users who have not yet confirmed their accounts.
+
 **Campaign Available Seats:**
 - Indicates the remaining seats available in the campaign.
+
 **Total Revenue:**
 - Displays the total amount of revenue generated by the campaign.
+
 **First Signup:**
 - Shows the date and time of the first user signup for the campaign.
+
 **Most Recent Signup:**
 - Displays the date and time of the most recent user signup for the campaign.
 
-### Campaign Statics:
+## Campaign approval status:
 
 **Open**:
 - Indicates that neither the confirmation nor the revocation link has been clicked yet, as displayed in the report table.
+
 **Approved**:
 - Shows that the confirmation link has been clicked, as reflected in the report table.
+
 **Rejected**:
 - Displays that the revocation link has been clicked, as shown in the report table.
 
-### Campaign User Statistics:
+
+## Campaign User Statistics:
 
 **Logins**:
 - Displays the number of times the user has logged into the system.
+
 **Badges awarded**:
 - Shows the total number of badges the user has earned.
+
 **Enrolled courses**:
 - Indicates the number of courses the user is currently enrolled in.
+
 **In-progress courses**:
 - Lists the courses the user has started but not yet completed.
+
 **Completed courses**:
 - Shows the courses the user has finished.
+
 **Activities completed**:
 - Displays the total number of activities the user has completed in the courses.
 
-### Campaign conditions report:
+## Campaign conditions report:
 
 Report conditions allow you to control which data is displayed when the report is viewed. These conditions are set by the report creator, and users viewing the report cannot change or override the specified condition values.
 
-### Campaign Filters report:
+## Campaign Filters report:
 
 Report filters allow users viewing the report to further limit the data being displayed, by selecting their own values for each filter. Filter values are stored on a per-user basis.
 
+![Campaign-report-table](https://github.com/user-attachments/assets/cf3182fb-cfcf-4524-a250-bcb479bc1206)
 
-### Dash Plugin Data Source: Campaigns
+## Dash Plugin Data Source: Campaigns
 
 Dash plugin data source provides insights into campaigns created within the system. It includes key metrics and detailed statistics related to each campaign, helping administrators track user participation, campaign performance, and other relevant data.
 
-### Dash Campaign Preferences:
+## Dash Campaign Preferences:
 
-#### Campaign Fields:
+## Campaign Fields:
 **Name:**
 - Displays the campaign name in the Dash report table.
+
 **Background Image:**
 - Displays the background image used for the campaign.
+
 **Background Image (Linked):**
 - Provides a link to the background image.
+
 **Header Image:**
 - Shows the image displayed in the campaign header.
+
 **Header Image (Linked):**
 - Provides a link to the header image.
+
 **Logo Image:**
 - Displays the campaign logo.
+
 **Logo Image (Linked):**
 - Provides a link to the logo image.
+
 **Description:**
 - Provides a brief description of the campaign.
+
 **Comments:**
 - Additional notes or comments related to the campaign.
+
 **Time Created:**
 - The date and time when the campaign was created.
+
 **Time Modified:**
 - The date and time when the campaign was last modified.
+
 **Capacity Status:**
 - Indicates the current enrollment capacity status of the campaign.
+
 **Total Capacity:**
 - The maximum number of users who can enroll in the campaign.
+
 **Available Capacity:**
 - The remaining number of available seats for enrollment.
+
 **Available/Total Capacity:**
 - Shows the ratio of available seats to total capacity.
+
 **Status:**
 - Displays the current campaign status (active, archived, etc.).
+
 **Visibility:**
 - Controls the visibility settings of the campaign.
+
 **Restrict by Role:**
 - Limits campaign access based on user roles.
+
 **Restrict by Cohorts:**
 - Limits access to specific cohorts within the campaign.
+
 **Approval Type:**
 - Specifies the approval process required for the campaign.
+
 **Approval Roles:**
 - Defines the roles involved in the approval process.
+
 **Available Start Date:**
 - The start date for the campaign's availability.
+
 **Available Closes:**
 - The end date for the campaign's availability.
+
 **Password:**
 - A password that may be required for campaign access.
+
 **Enrolment Key:**
-- A key required for users to enroll in the campaign.
+- A key is required for users to enroll in the campaign.
+
 **Cohort Membership:**
 - Indicates the cohorts assigned to the campaign.
+
 **Global Role:**
 - Displays the global role associated with the campaign.
+
 **Campaign Owner:**
 - Identifies the user or entity responsible for the campaign.
+
 **Campaign User with Link:**
 - Provides a link to the campaign user.
+
 **Payment:**
 - Details the payment required for participating in the campaign.
+
 **Registration Fee:**
 - Specifies the registration fee for the campaign.
+
 **Expiration Date:**
 - Indicates when the campaign will expire or become inactive.
 
-#### Filters:
+## Filters:
 
 This section provides filtering options where users can input text to refine their search results based on specific campaign fields.
 
 **Payment:**
 - Filters and displays the payment method used for the campaign, showing results based on whether the user selected "Free" or "Paid" for the campaign.
+
 **Campaign Password:**
-- Filters the fiel based on whether a password was set for access.
+- Filters the field based on whether a password was set for access.
+
 **Approval Types:**
 - Filters the campaigns based on the approval process type (e.g., Opt-in, Full Opt-out).
+
 **Campaign Owner:**
 - Filters campaigns based on the owner or person responsible for the campaign.
 
-#### Conditions:
+## Conditions:
 
 The conditions option allows the user to select criteria based on specific campaigns from the options below:
 
 **My Campaigns:**
 - Filters to display only the campaigns owned by the current user.
+
 **Approval Types:**
 - Filters campaigns based on the approval process type (e.g., Opt-in, Full Opt-out).
+
 **Campaign Dates:**
 - Displays campaigns categorized as past, present, or future based on the current date.
+
 **Hide My Campaigns:**
 - Option to exclude the user's own campaigns from the displayed list.
+
+![Dash-data-source-campaign](https://github.com/user-attachments/assets/d975d038-eed6-4540-95a0-aa862b29413c)
 
 # Best Practices and Tips:
 
