@@ -29,7 +29,7 @@ The Magic Authentication Pro plugin is an enhanced version of the Magic Authenti
 
 2. **Magic Custom Login Page**: With the Magic Custom Login Page feature, you gain full control over the login page. A separate custom login page is created, enabling you to customize its appearance and layout. You can choose to display only one input field for the email address and conditionally show additional input elements based on the entered email address and its associated authentication method.
 
-3. **Campaign**: The campaign feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, reCAPTCHA, Payment, Redirect after form submission, Approval roles for Parent, Campaign course allows to define roles (student and their parent) and for the course Group & Grouping ,  define form fields, set up enrolments, and assignments, and even manage capacity within the campaign.
+3. **Campaign**: The campaign feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, reCAPTCHA, Payment, Redirect after form submission, Approval roles for Parent, Campaign course allows to define roles (student and their parent) and for the course Group & Grouping ,  define form fields, set up enrolments, and assignments, and even manage capacity within the campaign. Existing users have different campaign submission options based on their roles.
 
 4. **Allow User to Use Username for Login**: By enabling this feature, users have the option to enter their username instead of their email address in the login form. The plugin will determine the corresponding email address for the provided username and send the magic link to that associated email address. A global setting controls this behavior.
 
@@ -42,6 +42,13 @@ The Magic Authentication Pro plugin is an enhanced version of the Magic Authenti
 8. **Quick Registration**: The Quick Registration feature facilitates a streamlined registration process by allowing users to quickly create accounts using their email addresses without the need for additional profile information. This can be useful in scenarios where minimal user information is required.
 
 9. **Magic user accounts**: The Magic User Accounts offer a convenient interface for managing users with magic authentication, with options to view and modify user information, control access, and perform essential administrative tasks. This list includes users with magic authentication enabled and authorized to access Moodle using this method.
+
+10. **Report source: Payment transaction**: The Payment Transaction Report Source provides information about payment activities in campaigns. It allows users to create reports that show details like payment methods, amounts, and statuses, helping to track and manage financial transactions within the campaigns in a single page.
+
+11. **Report source: Campaigns**: The Campaigns Report Source provides detailed data about different campaigns. It allows users to generate reports that include campaign information such as enrollment, approval status, participation, and overall campaign performance. This helps in managing and analyzing the effectiveness and reach of campaigns.
+
+12. **Bank Transfer support**: Bank Transfer Support refers to the ability for users to make payments through bank transfers as part of the payment options available in the system. This feature allows users to complete their transactions securely by transferring funds directly from their bank account to the campaign's designated account.
+
 
 # Installation and initial setup
 
@@ -724,7 +731,7 @@ It provide comprehensive insights into financial activities, combining authentic
 
 # Bank Transference support:
 
-The back transference payment gateway is integrated into the magic campaign to facilitate user registrations and payments. This feature is particularly important during the registration process, as it allows users to complete their payments securely. By ensuring that users can trust the payment process, this feature enhances their overall experience with the magic campaign, making them more likely to complete their registrations and engage with the offerings confidently.
+The Bank transference payment gateway is integrated into the magic campaign to facilitate user campaign signup and payments. This feature is particularly important during the registration process, as it allows users to complete their payments securely. By ensuring that users can trust the payment process, this feature enhances their overall experience with the magic campaign, making them more likely to complete their signup and engage with the offerings confidently.
 
 ![Ban-transference-Campaign-Payment](https://github.com/user-attachments/assets/a49f368e-00ca-4be4-8d3f-9092a83c2be4)
 
@@ -741,30 +748,32 @@ The list of the campaign fields are explained here,
 
 https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
 
+The Campaigns report builder includes both "Conditions" and "Filters" options.
+
 ## Campaign Groups:
 
 **Group Name**:
-- Displays the name of the campaign course in the report table.
+- Displays the name of the campaign group.
 
 **Group ID**:
-- Shows the unique ID of the campaign group in the report table.
+- Shows the unique ID of the campaign group.
 
 **Group Capacity**:
 - Represents the maximum number of users who can use the 'Group Enrollment Key' to access the course.
 
 **Member Count**
-- Displays the total number of members in the campaign group in the report table.
+- Displays the total number of members in the campaign group.
 
 **Group Available Seats**
-- The number of available seats in the campaign group is shown in the report table.
+- The number of available seats in the campaign group is shown.
 
 **Status**
 - Indicates whether the group is Available or Full.
 
-## Campaign Statics:
+## Campaign Statistics:
 
 **Confirmed Users:**
-- Displays the number of users who have completed the signup process and confirmed their accounts.
+- Displays the number of users who have completed the campaign signup process and confirmed their accounts.
 
 **Unconfirmed Users:**
 - Shows the number of users who have not yet confirmed their accounts.
@@ -813,25 +822,17 @@ https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
 **Activities completed**:
 - Displays the total number of activities the user has completed in the courses.
 
-## Campaign conditions report:
-
-Report conditions allow you to control which data is displayed when the report is viewed. These conditions are set by the report creator, and users viewing the report cannot change or override the specified condition values.
-
-## Campaign Filters report:
-
-Report filters allow users viewing the report to further limit the data being displayed, by selecting their own values for each filter. Filter values are stored on a per-user basis.
 
 ![Campaign-report-table](https://github.com/user-attachments/assets/cf3182fb-cfcf-4524-a250-bcb479bc1206)
 
-# Dash Plugin Data Source: Campaigns
 
-Dash plugin data source provides insights into campaigns created within the system. It includes key metrics and detailed statistics related to each campaign, helping administrators track user participation, campaign performance, and other relevant data.
+# Dash Data Source: Campaigns
 
-## Dash Campaign Preferences:
+Dash data source provides insights into campaigns created within the system. It includes key metrics and detailed statistics related to each campaign, helping administrators track user participation, campaign performance, and other relevant data.
 
 ## Campaign Fields:
-**Name:**
-- Displays the campaign name in the Dash report table.
+
+The list of the campaigns fields for Dash data source are explained here,
 
 **Background Image:**
 - Displays the background image used for the campaign.
@@ -851,80 +852,8 @@ Dash plugin data source provides insights into campaigns created within the syst
 **Logo Image (Linked):**
 - Provides a link to the logo image.
 
-**Description:**
-- Provides a brief description of the campaign.
+https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
 
-**Comments:**
-- Additional notes or comments related to the campaign.
-
-**Time Created:**
-- The date and time when the campaign was created.
-
-**Time Modified:**
-- The date and time when the campaign was last modified.
-
-**Capacity Status:**
-- Indicates the current enrollment capacity status of the campaign.
-
-**Total Capacity:**
-- The maximum number of users who can enroll in the campaign.
-
-**Available Capacity:**
-- The remaining number of available seats for enrollment.
-
-**Available/Total Capacity:**
-- Shows the ratio of available seats to total capacity.
-
-**Status:**
-- Displays the current campaign status (active, archived, etc.).
-
-**Visibility:**
-- Controls the visibility settings of the campaign.
-
-**Restrict by Role:**
-- Limits campaign access based on user roles.
-
-**Restrict by Cohorts:**
-- Limits access to specific cohorts within the campaign.
-
-**Approval Type:**
-- Specifies the approval process required for the campaign.
-
-**Approval Roles:**
-- Defines the roles involved in the approval process.
-
-**Available Start Date:**
-- The start date for the campaign's availability.
-
-**Available Closes:**
-- The end date for the campaign's availability.
-
-**Password:**
-- A password that may be required for campaign access.
-
-**Enrolment Key:**
-- A key is required for users to enroll in the campaign.
-
-**Cohort Membership:**
-- Indicates the cohorts assigned to the campaign.
-
-**Global Role:**
-- Displays the global role associated with the campaign.
-
-**Campaign Owner:**
-- Identifies the user or entity responsible for the campaign.
-
-**Campaign User with Link:**
-- Provides a link to the campaign user.
-
-**Payment:**
-- Details the payment required for participating in the campaign.
-
-**Registration Fee:**
-- Specifies the registration fee for the campaign.
-
-**Expiration Date:**
-- Indicates when the campaign will expire or become inactive.
 
 ## Filters:
 
@@ -959,6 +888,17 @@ The conditions option allows the user to select criteria based on specific campa
 - Option to exclude the user's own campaigns from the displayed list.
 
 ![Dash-data-source-campaign](https://github.com/user-attachments/assets/d975d038-eed6-4540-95a0-aa862b29413c)
+
+# Campaigns for existing usres
+
+After creating the campaigns, when the existing user oen the campaign form. The user can see the three tabs with options "Myself", "Team members" and "New user"
+
+**Myself:** The user can submit the campaign to apply the campaign assignment for themselves. Since the user already exists in the system, no campaign form is required.
+
+**Team Member:** A user with a parent role can submit the campaign on behalf of other users (child users). No campaign form is necessary, as these users already exist.
+
+**New User:** The user can submit the campaign for a new user by entering their details in a form.
+
 
 # Best Practices and Tips:
 
