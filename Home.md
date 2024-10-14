@@ -899,6 +899,8 @@ After creating the campaigns, when the existing user oen the campaign form. The 
 
 **New User:** The user can submit the campaign for a new user by entering their details in a form.
 
+![Campaign-existing-user](https://github.com/user-attachments/assets/2cc01742-053b-416e-af6e-6d7789616045)
+
 
 # Best Practices and Tips:
 
