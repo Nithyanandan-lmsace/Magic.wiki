@@ -21,7 +21,7 @@ The Magic Authentication plugin for Moodle is a convenient and secure authentica
 
 ## Magic Authentication Pro — paid version
 
-The Magic Authentication Pro plugin is an enhanced version of the Magic Authentication plugin for Moodle. It introduces additional features that enhance the authentication and login experience for users. With this plugin, users can conveniently register by entering their email addresses. Administrators gain the ability to create and manage registration campaign, customize the login page to align with their organization's branding, and leverage a range of customization options. These enhancements result in a smoother and more user-friendly authentication and login process within Moodle.
+The Magic Authentication Pro plugin is an enhanced version of the Magic Authentication plugin for Moodle. It introduces additional features that enhance the authentication and login experience for users. With this plugin, users can conveniently register by entering their email addresses. Administrators gain the ability to create and manage registration campaigns, customize the login page to align with their organization's branding, and leverage a range of customization options. These enhancements result in a smoother and more user-friendly authentication and login process within Moodle.
 
 #### Key Features: ####
 
@@ -29,7 +29,7 @@ The Magic Authentication Pro plugin is an enhanced version of the Magic Authenti
 
 2. **Magic Custom Login Page**: With the Magic Custom Login Page feature, you gain full control over the login page. A separate custom login page is created, enabling you to customize its appearance and layout. You can choose to display only one input field for the email address and conditionally show additional input elements based on the entered email address and its associated authentication method.
 
-3. **Campaign**: The campaign feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, reCAPTCHA, Payment, Redirect after form submission, Approval roles for Parent, Campaign course allows to define roles (student and their parent) and for the course Group & Grouping ,  define form fields, set up enrolments, and assignments, and even manage capacity within the campaign. Existing users have different campaign submission options based on their roles.
+3. **Campaign**: The campaign feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, reCAPTCHA, Payment, Redirect after form submission, Approval roles for Parents, Campaign course allows to define roles (student and their parent) and for the course Group & Grouping,  define form fields, set up enrolments, and assignments, and even manage capacity within the campaign. Existing users have different campaign submission options based on their roles.
 
 4. **Allow User to Use Username for Login**: By enabling this feature, users have the option to enter their username instead of their email address in the login form. The plugin will determine the corresponding email address for the provided username and send the magic link to that associated email address. A global setting controls this behavior.
 
@@ -124,7 +124,7 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
 
     **Magic only**: This option allows only users authenticated through the magic authentication method will be able to receive a magic link via email. Users who have registered and authenticated using other methods will not have access to this feature.
 
-    **Any method**: This option allows users authenticated through any authentication method to receive a magic link via email. This means that users who have registered and authenticated using different authentication methods.
+    **Any method**: This option allows users authenticated through any authentication method to receive a magic link via email. This means that users who have registered and authenticated use different authentication methods.
 
 
 6. **Owner account role**:
@@ -246,7 +246,7 @@ At the site level, site administrators can access it through the "*`Site adminis
 ![register_sitelevel-png-1366×625-](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/28985527-e3cc-458a-973e-69d99f5ab96f)
 
 
-Within a course, participants can access it by clicking on the "*`Quick registration`*" button located next to the "Enrol users" option.
+Within a course, participants can access it by clicking on the "*`Quick registration`*" button located next to the "Enroll users" option.
 
 ![Demo-course-01-Participants](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/6b3770ae-205c-4671-847a-40fe43c91677)
 
@@ -403,7 +403,7 @@ To enable Magic Sign Up in Magic Authentication, follow these steps:
 
 ## Feature: Magic campaign
 
-The concept of magic campaign in Magic authentication allows users to create customized registration forms for specific purposes or events. The campaign provide the flexibility to customize various aspects of the registration form to meet specific requirements. Participants can sign up using these custom forms, making the registration process more personalized and efficient.
+The concept of magic campaign in Magic authentication allows users to create customized registration forms for specific purposes or events. The campaign provides the flexibility to customize various aspects of the registration form to meet specific requirements. Participants can sign up using these custom forms, making the registration process more personalized and efficient.
 
 ![campaign_view (1)](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/6227ba94-1ecc-4a11-8601-d1e9b5052507)
 
@@ -422,11 +422,11 @@ The concept of magic campaign in Magic authentication allows users to create cus
 5. Once you have configured all the settings for the campaign, click on the "Save changes" button to create the campaign.
 
 
-**In Magic campaign, two capabilities control access to the campaign list**:
+**In the Magic campaign, two capabilities control access to the campaign list**:
 
-1. **"auth/magic:viewcampaignlists"**: This capability is assigned to admins or managers, permitting them to view all campaign. With this capability, they can see the list of all campaign created by different campaign owners.
+1. **"auth/magic:viewcampaignlists"**: This capability is assigned to admins or managers, permitting them to view all campaigns. With this capability, they can see the list of all campaigns created by different campaign owners.
 
-2. **"auth/magic:viewcampaignownerlists"** : This capability is assigned to campaign owners, allowing them to view their campaign only. Campaign owners will be able to see the campaign they have created and manage them, but they won't have access to campaign created by other users.
+2. **"auth/magic:viewcampaignownerlists"**: This capability is assigned to campaign owners, allowing them to view their campaign only. Campaign owners will be able to see the campaigns they have created and manage them, but they won't have access to campaigns created by other users.
 
 **Each campaign can be customized using the following settings**:
 
@@ -480,7 +480,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
 - **Background image:** A file picker to upload and set a background image for the campaign.
 
-- **Transparent form:** A checkbox field that allows users to choose whether to display a border, box-shadow, or background color for the form.
+- **Transparent form:** A checkbox field that allows users to choose whether to display a border, box shadow or background colour for the form.
 
 - **Display campaign owner's profile picture:** A checkbox to choose whether to display the campaign owner's profile picture.
 
@@ -504,7 +504,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
 1. **reCAPTCHA**: Choose an option from the multi-select field to enable or disable the reCAPTCHA feature on the campaign form.
 
-2. **Require email confirmation**: Force users to confirm their account with an email before the sign up is complete. This setting is only applicable for new user accounts created via a campaign.
+2. **Require email confirmation**: Force users to confirm their account with an email before the sign-up is complete. This setting is only applicable to new user accounts created via a campaign.
 
    - **No:** After signing up for the campaign, the specific user is logged in, and email confirmation is not needed.
 
@@ -519,7 +519,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 1. **Type**: Specifies whether the campaign is free or paid using the multi-select option.
    - **Free:** Users can sign up for the campaign without any cost.
    - **Paid:** Users are required to make a payment for the campaign after signing up.
-     - **Fee:** The amount that needs to be paid upon sign up.
+     - **Fee:** The amount that needs to be paid upon sign-up.
      - **Currency:** Choose the currency for the fee from the multi-select option.
      - **Account:** The registration fee will be paid to the selected account in the multi-select option.
 
@@ -580,7 +580,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
 1. **Campaign course**:
     - **Disabled:** Selecting this option disables the user from auto-enrolling in the campaign course.
-    - **Course1:** Selecting the course will enroll the user in the selected course after signing up for the campaign course.
+    - **Course1:** Selecting the course will enrol the user in the selected course after signing up for the campaign course.
 
 2. **Course role for student**:
     - **Disabled:** Selecting this option prevents the user from assigning roles for the selected course context.
@@ -639,7 +639,7 @@ Each form field can be configured with the following options:
 
 2. **Optional**: The field will be visible on the campaign signup form, but users will have the choice to leave it blank if they prefer.
 
-3. **Hidden (use provided text)**: The field will not be visible on the campaign signup     form, but the campaign owner can provide a custom value for this field in the backend.
+3. **Hidden (use provided text)**: The field will not be visible on the campaign signup form, but the campaign owner can provide a custom value for this field in the backend.
 
 4. **Hidden (use default)**: The field will not be visible on the campaign signup form, but a default value will be used for this field in the backend.
 
@@ -650,11 +650,11 @@ Each form field can be configured with the following options:
 
 ### Assignments
 
-- **Cohort membership**: A autocomplete select field populated with all cohorts on the site level context, allowing the selection of cohorts to be assigned to the user accounts created through the campaign.
+- **Cohort membership**: An autocomplete select field populated with all cohorts on the site level context, allowing the selection of cohorts to be assigned to the user accounts created through the campaign.
 
 - **Global roles**: A multi-select field populated with all roles available on the site context level, allowing the selection of roles to be assigned to the user accounts created through the campaign.
 
-- **Campaign owner account**:  A autocomplete select field populated with all users on the site, allowing the selection of a user who will be assigned as the parent to the user accounts created through the campaign.
+- **Campaign owner account**: An autocomplete select field populated with all users on the site, allowing the selection of a user who will be assigned as the parent to the user accounts created through the campaign.
 
 ![campaign_assign](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5d06641c-3f8e-4048-903a-006ede64315b)
 
@@ -670,7 +670,7 @@ Each form field can be configured with the following options:
 
 ### Welcome Message Settings
 
-- **Send welcome message to new accounts**: A checkbox to enable sending a welcome message to newly created accounts, with placeholders to personalize the message.
+- **Send a welcome message to new accounts**: A checkbox to enable sending a welcome message to newly created accounts, with placeholders to personalize the message.
 
 - **Welcome message content**: A text editor field pre-filled with a standard message, which can be customized.
 
@@ -693,7 +693,7 @@ Each form field can be configured with the following options:
 
 # Report sources: Payment transactions
 
-It provide comprehensive insights into financial activities, combining authentication details with transaction reporting for a more holistic understanding.
+It provides comprehensive insights into financial activities, combining authentication details with transaction reporting for a more holistic understanding.
 
 **Filters**:
 - This option aids in filtering the User object, Payment gateway, Origin, and Status.
@@ -710,7 +710,7 @@ It provide comprehensive insights into financial activities, combining authentic
 - It provides a direct link to the course or campaign within the Moodle platform that is associated with the payment transaction.
 
 **Payment Gateway**:
-- This section is likely for specifying the payment gateway through which the transaction was processed. It could include popular gateways like PayPal, Stripe, or others.
+- This section is likely to specify the payment gateway through which the transaction was processed. It could include popular gateways like PayPal, Stripe, or others.
 
 **Fullname with link**:
 - This field displays the full name with a link leading to the user's profile page.
@@ -744,7 +744,7 @@ Once the "Campaigns" report source is created as the custom report, the fields f
 
 ## Campaign fields:
 
-The list of the campaign fields are explained here,
+The list of the campaign fields is explained here,
 
 https://github.com/Nithyanandan-lmsace/Magic/wiki#general-settings
 
@@ -828,11 +828,11 @@ The Campaigns report builder includes both "Conditions" and "Filters" options.
 
 # Dash Data Source: Campaigns
 
-Dash data source provides insights into campaigns created within the system. It includes key metrics and detailed statistics related to each campaign, helping administrators track user participation, campaign performance, and other relevant data.
+The Dash data source provides insights into campaigns created within the system. It includes key metrics and detailed statistics related to each campaign, helping administrators track user participation, campaign performance, and other relevant data.
 
 ## Campaign Fields:
 
-The list of the campaigns fields for Dash data source are explained here,
+The list of the campaign fields for the Dash data source is explained here,
 
 **Background Image:**
 - Displays the background image used for the campaign.
@@ -889,9 +889,9 @@ The conditions option allows the user to select criteria based on specific campa
 
 ![Dash-data-source-campaign](https://github.com/user-attachments/assets/d975d038-eed6-4540-95a0-aa862b29413c)
 
-# Campaigns for existing usres
+# Campaigns for existing users
 
-After creating the campaigns, when the existing user oen the campaign form. The user can see the three tabs with options "Myself", "Team members" and "New user"
+After creating the campaigns, when the existing user opens the campaign form. The user can see the three tabs with options "**Myself**", "**Team members**" and "**New user**"
 
 **Myself:** The user can submit the campaign to apply the campaign assignment for themselves. Since the user already exists in the system, no campaign form is required.
 
