@@ -219,7 +219,7 @@ Create a user context role and a profile field with a text type for the role. As
 
 Quick Registration is a convenient feature in the Magic Auth plugin that allows for fast and efficient user registration and course enrollment. It simplifies the process by enabling users to register and join a course in a single step. This feature is accessible only to users with the appropriate capability within the context, ensuring that only authorized individuals can use it.
 
-### General Setting
+### General
 **First name:** The first name of the user for registration in magic authentication.
 
 **Last name:**  The last name of the user for registration in magic authentication.
@@ -746,7 +746,7 @@ Once the "Campaigns" report source is created as the custom report, the fields f
 
 The list of the campaign fields are explained here,
 
-https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
+https://github.com/Nithyanandan-lmsace/Magic/wiki#general-setting
 
 The Campaigns report builder includes both "Conditions" and "Filters" options.
 
@@ -852,7 +852,7 @@ The list of the campaigns fields for Dash data source are explained here,
 **Logo Image (Linked):**
 - Provides a link to the logo image.
 
-https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-setting
+https://github.com/Nithyanandan-lmsace/Magic/wiki#general-setting
 
 
 ## Filters:
