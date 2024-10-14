@@ -389,13 +389,13 @@ To enable Magic Sign Up in Magic Authentication, follow these steps:
 ![M411-Administration-Plugins-Auth-plugins-Magic-authentication-pro-Magic-Sign-Up](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/d9f58f61-c802-4bce-a25e-06f9b7770ee1)
 
 
-### By default, the "Auto create users" checkbox is set to false. In this default state:
+### By default, the "Auto create users" checkbox is set to false in this default state:
 
 - Only existing users will receive a magic link when they enter their email address in the login form. If the email address does not match an existing account, no action will be taken.
 
 ### However, when the "Auto create users" checkbox is set to true:
 
-- Users who enter an email address that does not belong to an existing account will receive a magic registration link.
+- Users who enter an email address that is not associated with an existing account will receive a magic registration link. Once the registration link is clicked, the user account will be successfully created.
 
 
 ![Moodle 411 Demo_ Log in to the site](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/055f2243-beb5-4dd9-8ec2-7dba0968259c)
