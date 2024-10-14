@@ -746,7 +746,7 @@ Once the "Campaigns" report source is created as the custom report, the fields f
 
 The list of the campaign fields are explained here,
 
-https://github.com/Nithyanandan-lmsace/Magic/wiki#general-setting
+https://github.com/Nithyanandan-lmsace/Magic/wiki#general
 
 The Campaigns report builder includes both "Conditions" and "Filters" options.
 
@@ -852,7 +852,7 @@ The list of the campaigns fields for Dash data source are explained here,
 **Logo Image (Linked):**
 - Provides a link to the logo image.
 
-https://github.com/Nithyanandan-lmsace/Magic/wiki#general-setting
+https://github.com/Nithyanandan-lmsace/Magic/wiki#general
 
 
 ## Filters:
