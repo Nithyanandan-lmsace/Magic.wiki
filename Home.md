@@ -219,7 +219,7 @@ Create a user context role and a profile field with a text type for the role. As
 
 Quick Registration is a convenient feature in the Magic Auth plugin that allows for fast and efficient user registration and course enrollment. It simplifies the process by enabling users to register and join a course in a single step. This feature is accessible only to users with the appropriate capability within the context, ensuring that only authorized individuals can use it.
 
-### General
+### General Setting
 **First name:** The first name of the user for registration in magic authentication.
 
 **Last name:**  The last name of the user for registration in magic authentication.
